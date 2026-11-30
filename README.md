@@ -1,8 +1,8 @@
 # Vatsal Mishra
 
 <p>
-  <a href="https://vatsal28.github.io"><img src="https://img.shields.io/badge/Portfolio-vatsal28.github.io-2962ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://x.com/cryptikcell"><img src="https://img.shields.io/badge/X-@cryptikcell-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://vatsalmishra.org"><img src="https://img.shields.io/badge/Portfolio-vatsalmishra.org-2962ff?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://x.com/watt_cell"><img src="https://img.shields.io/badge/X-@watt__cell-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.linkedin.com/in/vatsal-mishra-549481119"><img src="https://img.shields.io/badge/LinkedIn-Vatsal_Mishra-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
@@ -22,7 +22,7 @@ By day I work on AI models, data workflows, and monitoring systems that keep peo
 ## Building now
 
 ### [FakeOut](https://fakeout.io) · fact-checking in your pocket
-Android and iOS app that helps people check viral claims before sharing them. A daily feed of trending debunks from 100+ certified fact-checkers, with AI image/video scanning and claim checks one tab away. **16K+ downloads.**
+Android and iOS app that helps people check viral claims before sharing them. A daily feed of trending debunks from 100+ certified fact-checkers, with AI image/video scanning and claim checks one tab away. **10K+ downloads on Google Play.**
 
 ### Agents that actually run my life
 Two self-hosted AI agents live on a mini PC in my house and talk to me over Telegram and Discord:
@@ -59,5 +59,5 @@ agents online · apps shipped · nothing in the cloud that doesn't need to be
 
 ```
 vatsal@homelab:~$ echo $CONTACT
-portfolio: vatsal28.github.io · x: @cryptikcell · yt: watt_cell
+portfolio: vatsalmishra.org · x: @watt_cell · yt: watt_cell
 ```
